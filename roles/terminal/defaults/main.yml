@@ -12,10 +12,10 @@ zsh_plugins:
     version: 85919cd1ffa7d2d5412f6d3fe437ebdbeeec4fc5
   - name: zsh-syntax-highlighting # colors the command line
     repo: https://github.com/zsh-users/zsh-syntax-highlighting.git
-    version: 0c549153c86faeac6078497c9c34a4abb11da001
+    version: 85d8df2429db0a1eba933f2d4d1f06ed4782f2ae
   - name: fzf-tab # Tab completes in an fzf list (loaded once this folder exists)
     repo: https://github.com/Aloxaf/fzf-tab.git
-    version: 24105b15714bfec37989ed5c5b6e60f572253019
+    version: 62e540188b0e9ef2c98f4f9fa228fb0fb24a55d0
 fonts_base_url: "https://github.com/romkatv/powerlevel10k-media/raw/master"
 fonts_dest_dir: "{{ home_dir }}/Library/Fonts"
 fonts_meslo_files:
